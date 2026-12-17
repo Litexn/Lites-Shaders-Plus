@@ -2,13 +2,13 @@
 
 # Lite's Shaders+
 
-**Sakura Edition** &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; v2.2
+**Sakura Edition** &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; v2.3
 
 Preview a look, tune it in-game, and save it for the next time you play.
 
-### [↓ Download Windows setup](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.2/Lites-Shaders-Plus-Setup-2.2.exe)
+### [↓ Download Windows setup](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.3/Lites-Shaders-Plus-Setup-2.3.exe)
 
-[Release notes](https://github.com/Litexn/Lites-Shaders-Plus/releases/tag/v2.2) &nbsp; · &nbsp; [Quick start](#quick-start) &nbsp; · &nbsp; [All seven themes](media/README.md) &nbsp; · &nbsp; [Verify the installer](#verify-the-installer)
+[Release notes](https://github.com/Litexn/Lites-Shaders-Plus/releases/tag/v2.3) &nbsp; · &nbsp; [Quick start](#quick-start) &nbsp; · &nbsp; [All seven themes](media/README.md) &nbsp; · &nbsp; [Verify the installer](#verify-the-installer)
 
 <img src="media/sakura.png" width="840" alt="Sakura dashboard with the moonlit village, detected games and Start Game controls">
 
@@ -41,6 +41,20 @@ Preview a look, tune it in-game, and save it for the next time you play.
 
 The color preview uses a reference scene. Click **Apply preset** when you're ready. Check lighting, depth and motion in the game itself.
 
+## Keeping the game focused
+
+**Playing Farming Simulator 25?** Pause the game to free the mouse, then press <kbd>End</kbd>. Press it again to close. If the game still minimizes, try Windowed mode.
+
+Choose **Settings → General → Display → Menu focus** in the launcher. Changes apply the next time you open the menu.
+
+| Mode | When to use it |
+| --- | --- |
+| **Auto** · default | Keeps FS25 and games covering the monitor focused. If another game minimizes as the menu opens, return to that window and try again. Lite remembers the fallback for that window during capture. |
+| **Keep game focused** | Use mouse controls while the game stays active. Pause first because the game can still receive keyboard and raw mouse input. |
+| **Standard** | Gives the menu keyboard focus for search and text entry. Use this if your game handles focus changes well. |
+
+You can also edit shortcuts in the launcher under **Settings → Shortcuts**. Exclusive fullscreen can prevent overlays from appearing.
+
 ## Inside the shader editor
 
 Search by name, star favorites or open **Recent**. Drag active shaders to change their order. The editor keeps up to 64 parameter edits for Undo and Redo until you switch presets, reload effects or reset a shader.
@@ -53,7 +67,7 @@ Search by name, star favorites or open **Recent**. Drag active shaders to change
 | --- | --- |
 | <kbd>End</kbd> | Open or close the in-game menu |
 | <kbd>Ctrl</kbd> + <kbd>F8</kbd> | Pause or resume capture and shaders |
-| <kbd>Ctrl</kbd> + click a slider | Enter a precise value |
+| <kbd>Ctrl</kbd> + click a slider | Enter a precise value when the menu has keyboard focus |
 | Right-click a setting | Reset that setting |
 
 ## Make it yours
@@ -98,14 +112,14 @@ The optional **DLSS 5** setting uses RenoDX for neural processing on compatible 
 
 ## Verify the installer
 
-The Windows installer is unsigned. Compare the SHA-256 value below with the file you downloaded. The [checksum file](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.2/SHA256SUMS.txt) is also attached to the release.
+The Windows installer is unsigned. Compare the SHA-256 value below with the file you downloaded. The [checksum file](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.3/SHA256SUMS.txt) is also attached to the release.
 
 ```powershell
-Get-FileHash .\Lites-Shaders-Plus-Setup-2.2.exe -Algorithm SHA256
+Get-FileHash .\Lites-Shaders-Plus-Setup-2.3.exe -Algorithm SHA256
 ```
 
 ```text
-466ece26a56c2702257a77ee3e77d2b23bc8894a544919ae5a08ffd57fbdc83b
+c625d38cebd59582ff9ce6319852961b5119ce4e3d8156a3d822f6588a2e8222
 ```
 
 ---
