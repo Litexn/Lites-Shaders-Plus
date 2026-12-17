@@ -2,13 +2,13 @@
 
 # Lite's Shaders+
 
-**Sakura Edition** &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; v2.3
+**Sakura Edition** &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; v2.4
 
-Preview a look, tune it in-game, and save it for the next time you play.
+Start at native resolution, preview a look and tune it in-game.
 
-### [↓ Download Windows setup](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.3/Lites-Shaders-Plus-Setup-2.3.exe)
+### [↓ Download Windows setup](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.4/Lites-Shaders-Plus-Setup-2.4.exe)
 
-[Release notes](https://github.com/Litexn/Lites-Shaders-Plus/releases/tag/v2.3) &nbsp; · &nbsp; [Quick start](#quick-start) &nbsp; · &nbsp; [All seven themes](media/README.md) &nbsp; · &nbsp; [Verify the installer](#verify-the-installer)
+[Release notes](https://github.com/Litexn/Lites-Shaders-Plus/releases/tag/v2.4) &nbsp; · &nbsp; [Quick start](#quick-start) &nbsp; · &nbsp; [All seven themes](media/README.md) &nbsp; · &nbsp; [Verify the installer](#verify-the-installer)
 
 <img src="media/sakura.png" width="840" alt="Sakura dashboard with the moonlit village, detected games and Start Game controls">
 
@@ -40,6 +40,25 @@ Preview a look, tune it in-game, and save it for the next time you play.
 </table>
 
 The color preview uses a reference scene. Click **Apply preset** when you're ready. Check lighting, depth and motion in the game itself.
+
+## Native quality and custom resolutions
+
+Open **Settings → Performance** to set a default, or select a game to give it its own settings. The in-game menu shows the size of the captured game and the actual shader frame. The Detailed HUD also shows both.
+
+<p align="center">
+  <a href="media/resolution.png"><img src="media/resolution.png" width="780" alt="Resolution controls for native quality, custom shader pixels and Windows display preview"></a>
+</p>
+
+| Setting | What it does |
+| --- | --- |
+| **Native** · default | Processes the full captured frame. Set your game's own resolution and render scale in the game. |
+| **Pixel presets** | Select a limit such as 1920 × 1080, 2560 × 1440 or 3840 × 2160. Lite keeps the game's aspect ratio and never enlarges a smaller source to meet the limit. |
+| **Custom** | Enter a width from 320 to 8192 and a height from 180 to 8192, then click **Apply**. Select **Use global** to clear a game's override. |
+| **Dynamic resolution** | Optional. Reduces detail under load. Choosing Native or a pixel limit turns it off. With DLSS 5, only Lite Studio lighting adapts. |
+
+**With DLSS 5 enabled**, quit Lite from the tray and reopen it to apply a new shader size. The first captured window sets the size for that session.
+
+**Changing the desktop** is optional. Before opening a game, move the launcher onto the desired monitor. Under **Windows display**, choose a supported mode at its current refresh rate and click **Preview**. Choose **Keep** within 15 seconds or Lite restores the previous mode. A kept mode lasts until you click **Restore** or quit Lite. This affects the whole monitor.
 
 ## Keeping the game focused
 
@@ -106,20 +125,20 @@ The optional **DLSS 5** setting uses RenoDX for neural processing on compatible 
 
 - **Missing game?** Select **Rescan games**. If it still doesn't appear, open the game and use **Add manually**.
 - **Short shader list?** Enable **Load all installed shaders** in General settings and restart the app. Large libraries can take several minutes to compile. Individual third-party effects may fail to compile.
-- **Updating?** Quit from the system tray and rerun setup. Existing presets and settings are kept. Unchecking a component leaves previously installed files in place.
+- **Updating?** Quit from the system tray and rerun setup. Your presets are kept. Version 2.4 replaces the old percentage settings with Native and turns dynamic resolution off on first upgrade. Unchecking a component leaves previously installed files in place.
 
 </details>
 
 ## Verify the installer
 
-The Windows installer is unsigned. Compare the SHA-256 value below with the file you downloaded. The [checksum file](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.3/SHA256SUMS.txt) is also attached to the release.
+The Windows installer is unsigned. Compare the SHA-256 value below with the file you downloaded. The [checksum file](https://github.com/Litexn/Lites-Shaders-Plus/releases/download/v2.4/SHA256SUMS.txt) is also attached to the release.
 
 ```powershell
-Get-FileHash .\Lites-Shaders-Plus-Setup-2.3.exe -Algorithm SHA256
+Get-FileHash .\Lites-Shaders-Plus-Setup-2.4.exe -Algorithm SHA256
 ```
 
 ```text
-c625d38cebd59582ff9ce6319852961b5119ce4e3d8156a3d822f6588a2e8222
+b36fba11eb531afce457acec6da5fc59bdddadd76c65191fdc8ebe18cae9d01f
 ```
 
 ---
